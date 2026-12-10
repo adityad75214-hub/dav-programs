@@ -1,0 +1,7 @@
+Age,Salary,Department,City
+20.0,25000.0,CSE,Mysuru
+21.0,30000.0,ECE,Bengaluru
+,28000.0,CSE,Mysuru
+23.0,,ISE,Mangaluru
+22.0,35000.0,,Bengaluru
+,32000.0,ECE,Mysuru

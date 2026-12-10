@@ -1,0 +1,11 @@
+Student,Age,StudyHours,Attendance,Marks,Department,City
+Asha,20.0,2.5,75,65,CSE,Mysuru
+Bharat,21.0,,88,82,ISE,Bengaluru
+Charan,,3.0,82,74,CSE,Mysuru
+Diya,22.0,5.5,95,90,,Mangaluru
+Eshan,21.0,6.0,91,88,ISE,
+Farah,,3.5,78,78,CSE,Mysuru
+Gopal,22.0,,85,84,ECE,Mangaluru
+Hema,21.0,7.0,98,96,CSE,Mysuru
+Ishan,20.0,2.0,68,60,,Bengaluru
+Jaya,22.0,6.5,93,92,ECE,Mangaluru
